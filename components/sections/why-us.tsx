@@ -41,7 +41,7 @@ const features: Feature[] = [
 
 export function WhyUs() {
   return (
-    <Section tone="secondary" className="overflow-hidden">
+    <Section tone="secondary" aria-label="Why people love JP Cafe" className="overflow-hidden">
       <div className="bg-texture pointer-events-none absolute inset-0" />
 
       <Container className="relative">
@@ -62,7 +62,7 @@ export function WhyUs() {
                 key={feature.title}
                 className="group relative overflow-hidden rounded-card border border-coffee/10 bg-white p-7 shadow-soft transition-all duration-500 ease-out hover:-translate-y-1.5 hover:border-caramel/40 hover:shadow-luxe sm:p-8"
               >
-                <span className="absolute right-6 top-6 font-heading text-sm text-coffee/25">
+                <span className="absolute right-6 top-6 font-heading text-sm text-caramel-deep">
                   {String(index + 1).padStart(2, "0")}
                 </span>
 

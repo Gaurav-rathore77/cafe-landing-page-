@@ -1,6 +1,7 @@
 "use client";
 
 import { Clock, Info, Mail, MapPin, Navigation, Phone } from "lucide-react";
+import Image from "next/image";
 import { useState, type ReactNode } from "react";
 
 import { Button } from "@/components/ui/button";
@@ -16,7 +17,7 @@ function Detail({ icon, label, children }: { icon: ReactNode; label: string; chi
         {icon}
       </span>
       <div>
-        <p className="text-[0.65rem] font-semibold uppercase tracking-[0.22em] text-caramel">
+        <p className="text-[0.65rem] font-semibold uppercase tracking-[0.22em] text-caramel-deep">
           {label}
         </p>
         <p className="mt-1 text-sm leading-relaxed text-coffee">{children}</p>
@@ -29,7 +30,12 @@ export function Location() {
   const [feedback, setFeedback] = useState<string | null>(null);
 
   return (
-    <Section id="contact" tone="secondary" className="scroll-mt-24 overflow-hidden">
+    <Section
+      id="contact"
+      tone="secondary"
+      aria-label="Location and contact details"
+      className="scroll-mt-24 overflow-hidden"
+    >
       <Container>
         <div className="mx-auto max-w-3xl text-center">
           <Eyebrow>Find Us</Eyebrow>
@@ -92,34 +98,31 @@ export function Location() {
             )}
           </div>
 
-          {/* Replace this panel with a Google Maps iframe when a real address exists:
+          {/* Swap this photographic panel for a Google Maps iframe once a real
+              address is available:
               <iframe src="https://www.google.com/maps/embed?pb=YOUR_MAP_ID" ... /> */}
-          <div
-            role="img"
-            aria-label="Placeholder for a Google Maps embed"
-            className="relative flex h-[320px] flex-col items-center justify-center overflow-hidden rounded-image border border-coffee/10 bg-cream-secondary px-6 text-center sm:h-[420px]"
-          >
-            <div
-              className="absolute inset-0 opacity-70"
-              style={{
-                backgroundImage:
-                  "linear-gradient(to right, rgb(74 48 37 / 0.08) 1px, transparent 1px), linear-gradient(to bottom, rgb(74 48 37 / 0.08) 1px, transparent 1px)",
-                backgroundSize: "38px 38px",
-              }}
+          <div className="relative h-[320px] overflow-hidden rounded-image shadow-luxe sm:h-[420px]">
+            <Image
+              src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=85&w=1400"
+              alt="Warm, elegantly arranged dining room at JP Cafe"
+              fill
+              sizes="(max-width: 1024px) 100vw, 50vw"
+              className="object-cover"
             />
-            <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_20%,rgb(239_232_220/0.9)_100%)]" />
+            <div className="absolute inset-0 bg-gradient-to-t from-espresso/70 via-transparent to-transparent" />
 
-            <div className="relative">
-              <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-white shadow-soft">
-                <MapPin className="h-6 w-6 text-caramel" aria-hidden="true" />
+            <div className="absolute bottom-5 left-5 right-5 flex items-end justify-between gap-4 sm:bottom-7 sm:left-7 sm:right-7">
+              <div className="rounded-card bg-cream/95 px-4 py-3 shadow-soft backdrop-blur-sm">
+                <p className="text-[0.6rem] font-semibold uppercase tracking-[0.24em] text-caramel-deep">
+                  Find us
+                </p>
+                <p className="mt-1 font-heading text-lg text-espresso">
+                  A space worth staying for
+                </p>
+              </div>
+              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white/95 text-caramel shadow-soft">
+                <MapPin className="h-5 w-5" aria-hidden="true" />
               </span>
-              <p className="mt-5 font-heading text-2xl text-espresso">
-                Google Maps embed
-              </p>
-              <p className="mx-auto mt-2 max-w-xs text-sm leading-relaxed text-coffee">
-                Placeholder panel — add your map embed here once a real address
-                is available.
-              </p>
             </div>
           </div>
         </div>

@@ -12,7 +12,7 @@ export function Eyebrow({ children, className }: EyebrowProps) {
   return (
     <p
       className={cn(
-        "text-xs font-semibold uppercase tracking-[0.3em] text-caramel",
+        "text-xs font-semibold uppercase tracking-[0.3em] text-caramel-deep",
         className,
       )}
     >

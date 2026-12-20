@@ -5,7 +5,12 @@ import { Section } from "@/components/ui/section";
 
 export function Gallery() {
   return (
-    <Section id="gallery" className="scroll-mt-24">
+    <Section
+      id="gallery"
+      tone="white"
+      aria-label="JP Cafe photo gallery"
+      className="scroll-mt-24"
+    >
       <Container>
         <div className="mx-auto max-w-3xl text-center">
           <Eyebrow>A Glimpse of JP Cafe</Eyebrow>

@@ -52,7 +52,10 @@ export function Navbar() {
           : "border-transparent bg-transparent text-white [text-shadow:0_1px_12px_rgba(36,24,19,0.55)]",
       )}
     >
-      <nav className="mx-auto flex h-20 w-full max-w-[1240px] items-center justify-between px-5 sm:px-8 lg:grid lg:h-24 lg:grid-cols-[1fr_auto_1fr] lg:px-12">
+      <nav
+        aria-label="Main navigation"
+        className="mx-auto flex h-20 w-full max-w-[1240px] items-center justify-between px-5 sm:px-8 lg:grid lg:h-24 lg:grid-cols-[1fr_auto_1fr] lg:px-12"
+      >
         <Link
           href="#home"
           onClick={() => setMenuOpen(false)}
@@ -61,7 +64,7 @@ export function Navbar() {
             solid ? "text-espresso" : "text-white",
           )}
         >
-          JP <span className={cn("italic", solid ? "text-caramel" : "text-white/90")}>Cafe</span>
+          JP <span className={cn("italic", solid ? "text-caramel-deep" : "text-white/90")}>Cafe</span>
         </Link>
 
         <ul className="hidden items-center gap-8 lg:flex lg:justify-self-center xl:gap-10">
@@ -69,7 +72,10 @@ export function Navbar() {
             <li key={item.label}>
               <Link
                 href={item.href}
-                className="group relative inline-block py-2 text-[0.7rem] font-medium uppercase tracking-[0.22em] transition-colors duration-300 hover:text-caramel"
+                className={cn(
+                  "group relative inline-block py-2 text-[0.7rem] font-medium uppercase tracking-[0.22em] transition-colors duration-300",
+                  solid ? "hover:text-caramel-deep" : "hover:text-caramel",
+                )}
               >
                 {item.label}
                 <span
@@ -104,7 +110,7 @@ export function Navbar() {
           className={cn(
             "flex h-11 w-11 items-center justify-center rounded-full border transition-colors duration-300 lg:hidden",
             solid
-              ? "border-coffee/20 text-espresso hover:border-caramel hover:text-caramel"
+              ? "border-coffee/20 text-espresso hover:border-caramel hover:text-caramel-deep"
               : "border-white/50 text-white hover:border-white hover:bg-white/10",
           )}
         >
@@ -164,7 +170,7 @@ export function Navbar() {
                 <Link
                   href={item.href}
                   onClick={() => setMenuOpen(false)}
-                  className="block border-b border-coffee/10 py-4 font-heading text-xl text-espresso transition-colors duration-300 hover:text-caramel"
+                  className="block border-b border-coffee/10 py-4 font-heading text-xl text-espresso transition-colors duration-300 hover:text-caramel-deep"
                 >
                   {item.label}
                 </Link>

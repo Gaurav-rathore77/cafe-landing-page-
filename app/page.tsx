@@ -3,6 +3,7 @@ import { Navbar } from "@/components/layout/navbar";
 import { Gallery } from "@/components/sections/gallery";
 import { Hero } from "@/components/sections/hero";
 import { Location } from "@/components/sections/location";
+import { Menu } from "@/components/sections/menu";
 import { Reservation } from "@/components/sections/reservation";
 import { Story } from "@/components/sections/story";
 import { Testimonials } from "@/components/sections/testimonials";
@@ -12,10 +13,11 @@ export default function Home() {
   return (
     <>
       <Navbar />
-      <main>
+      <main id="main-content">
         <Hero />
         <Story />
         <WhyUs />
+        <Menu />
         <Gallery />
         <Testimonials />
         <Reservation />

@@ -11,6 +11,8 @@
   --color-coffee: #4a3025;
   --color-espresso: #241813;
   --color-caramel: #b98252;
+  /* Deeper caramel for small text on cream/white surfaces (AA contrast). */
+  --color-caramel-deep: #8a5a2b;
   --color-white: #ffffff;
 
   /* Typography -- font families are injected by next/font in the root layout */

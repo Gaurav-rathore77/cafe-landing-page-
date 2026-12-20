@@ -115,7 +115,7 @@ export function GalleryGrid() {
               sizes="(max-width: 1024px) 50vw, 55vw"
               className="object-cover transition-transform duration-700 ease-out group-hover:scale-110"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-espresso/60 via-espresso/5 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-espresso/80 via-espresso/10 to-transparent" />
             <div className="absolute inset-0 bg-espresso/0 transition-colors duration-500 group-hover:bg-espresso/20" />
 
             <span className="absolute bottom-4 left-4 text-[0.62rem] font-semibold uppercase tracking-[0.25em] text-white sm:bottom-5 sm:left-5">

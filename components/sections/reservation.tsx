@@ -106,7 +106,7 @@ export function Reservation() {
 
   const inputClass = (name: FieldName) =>
     cn(
-      "mt-2 w-full rounded-card border bg-cream px-4 py-3 text-sm text-espresso outline-none transition-colors placeholder:text-coffee/40 focus:ring-2 focus:ring-caramel/25",
+      "mt-2 w-full rounded-card border bg-cream px-4 py-3 text-sm text-espresso outline-none transition-colors placeholder:text-coffee/80 focus:ring-2 focus:ring-caramel/25",
       errors[name]
         ? "border-[#A33B2A]"
         : "border-coffee/15 focus:border-caramel",
@@ -141,7 +141,11 @@ export function Reservation() {
   const hasErrors = Object.keys(errors).length > 0;
 
   return (
-    <Section id="reserve" className="scroll-mt-24 overflow-hidden bg-espresso">
+    <Section
+      id="reserve"
+      aria-label="Table reservation demo"
+      className="scroll-mt-24 overflow-hidden bg-espresso"
+    >
       <div className="absolute inset-0 -z-20">
         <Image
           src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?q=85&w=1800"
@@ -158,7 +162,7 @@ export function Reservation() {
       <Container>
         <div className="grid gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:items-start lg:gap-20">
           <div className="text-white">
-            <Eyebrow className="text-caramel">Reservations</Eyebrow>
+            <Eyebrow className="text-white/80">Reservations</Eyebrow>
             <h2 className="mt-5 font-heading text-4xl leading-[1.08] tracking-tight sm:text-5xl lg:text-[3.5rem]">
               Your Table Is Waiting
             </h2>

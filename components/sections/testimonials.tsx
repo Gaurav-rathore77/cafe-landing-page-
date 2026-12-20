@@ -44,7 +44,12 @@ export function Testimonials() {
   };
 
   return (
-    <Section id="testimonials" tone="secondary" className="scroll-mt-24 overflow-hidden">
+    <Section
+      id="testimonials"
+      tone="secondary"
+      aria-label="Customer experiences"
+      className="scroll-mt-24 overflow-hidden"
+    >
       <div className="bg-texture pointer-events-none absolute inset-0" />
 
       <Container className="relative">
@@ -99,7 +104,7 @@ export function Testimonials() {
                 “{review.quote}”
               </blockquote>
 
-              <figcaption className="mt-auto pt-8 text-[0.62rem] font-semibold uppercase tracking-[0.25em] text-caramel">
+              <figcaption className="mt-auto pt-8 text-[0.62rem] font-semibold uppercase tracking-[0.25em] text-caramel-deep">
                 Sample review
               </figcaption>
             </motion.figure>

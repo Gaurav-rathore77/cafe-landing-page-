@@ -13,8 +13,8 @@ const variantStyles: Record<ButtonVariant, string> = {
   primary:
     "bg-espresso text-white shadow-soft hover:-translate-y-0.5 hover:bg-coffee hover:shadow-luxe",
   secondary:
-    "border border-coffee/25 text-coffee hover:border-caramel hover:text-caramel",
-  ghost: "text-coffee hover:text-caramel",
+    "border border-coffee/25 text-coffee hover:border-caramel hover:text-caramel-deep",
+  ghost: "text-coffee hover:text-caramel-deep",
   light:
     "border border-white/45 text-white hover:border-white hover:bg-white hover:text-espresso",
   ivory:

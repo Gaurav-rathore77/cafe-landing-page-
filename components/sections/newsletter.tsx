@@ -57,7 +57,7 @@ export function Newsletter() {
           aria-invalid={feedback?.type === "error"}
           aria-describedby={feedback ? "newsletter-feedback" : undefined}
           className={cn(
-            "w-full rounded-full border bg-white/10 px-5 py-3 text-sm text-white outline-none transition-colors placeholder:text-white/40 focus:ring-2 focus:ring-caramel/25 sm:w-64",
+            "w-full rounded-full border bg-white/10 px-5 py-3 text-sm text-white outline-none transition-colors placeholder:text-white/70 focus:ring-2 focus:ring-caramel/25 sm:w-64",
             feedback?.type === "error" ? "border-[#E39A8A]" : "border-white/25 focus:border-caramel",
           )}
         />

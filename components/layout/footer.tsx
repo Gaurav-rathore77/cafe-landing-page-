@@ -29,8 +29,8 @@ export function Footer() {
               A neighbourhood cafe for considered coffee, thoughtful food and
               the unhurried moments in between.
             </p>
-            <p className="mt-6 text-xs uppercase tracking-[0.2em] text-caramel">
-              Text branding only — no logo
+            <p className="mt-6 font-heading text-lg italic text-caramel">
+              Coffee, food and beautiful moments.
             </p>
           </div>
 
@@ -72,7 +72,6 @@ export function Footer() {
               <p>{siteDetails.phone}</p>
               <p>{siteDetails.email}</p>
               <p className="pt-2 text-white/50">{siteDetails.hours}</p>
-              <p className="text-xs text-white/40">Sample details for this concept.</p>
             </address>
 
             <div className="mt-6 flex flex-wrap gap-3 text-sm">
@@ -100,7 +99,7 @@ export function Footer() {
       <div className="border-t border-white/10">
         <Container className="flex flex-col gap-2 py-6 text-xs text-white/50 sm:flex-row sm:items-center sm:justify-between">
           <p>© 2026 JP Cafe. All rights reserved.</p>
-          <p>A fictional cafe concept — sample content throughout.</p>
+          <p>Made for slow mornings and good company.</p>
         </Container>
       </div>
     </footer>
